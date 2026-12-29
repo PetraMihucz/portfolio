@@ -118,10 +118,10 @@ dialog :focus-visible{outline-color:currentColor}
 
 /* Skills */
 .skills{background:var(--mist);padding-block:clamp(56px,8vw,110px)}
-.skill-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:44px;margin-top:12px}
+.skill-cols{display:grid;grid-template-columns:repeat(4,1fr);gap:44px 32px;margin-top:12px}
 .skill-cols svg{display:block;width:84px;height:78px;margin-bottom:18px}
 .skill-cols h3{font:600 1.1rem/1.3 var(--body);letter-spacing:0;margin-bottom:12px}
-.skill-cols li{font:400 clamp(1.4rem,2.1vw,1.8rem)/1.2 var(--display);letter-spacing:-.015em;padding:9px 0}
+.skill-cols li{font:400 1.45rem/1.2 var(--display);letter-spacing:-.015em;padding:9px 0}
 
 /* Toolkit */
 .toolkit{background:var(--plum);color:var(--white);padding-block:clamp(56px,8vw,110px)}
@@ -152,7 +152,7 @@ footer :focus-visible,.toolkit :focus-visible{outline-color:var(--white)}
   .tile.tall{grid-column:1/-1}
   .tile svg.shape{max-height:150px}
 }
-@media(max-width:1000px){.cert-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:1000px){.skill-cols{grid-template-columns:1fr 1fr}.cert-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:720px){
   .cert-grid{grid-template-columns:1fr;gap:12px}
   .cert{flex-direction:row;align-items:center;padding:18px}
@@ -278,9 +278,10 @@ footer :focus-visible,.toolkit :focus-visible{outline-color:var(--white)}
   <div class="wrap">
     <h2 class="ruled">Skills</h2>
     <div class="skill-cols">
-      <div><svg viewBox="0 0 120 110" aria-hidden="true"><path fill="#6E3F4F" d="M30 6c18 12 26 34 18 56C28 50 20 28 30 6ZM92 30c8 22 2 44-16 58-10-22-4-44 16-58ZM12 72c24-4 44 8 54 32-24 4-46-8-54-32Z"/></svg><h3>Product and clients</h3><ul><li>Product discovery</li><li>Client onboarding</li><li>Stakeholder management</li></ul></div>
-      <div><svg viewBox="0 0 120 110" aria-hidden="true"><path fill="#35516D" d="M10 106 13 58 27 26 56 8 86 14 105 38 109 106 86 106 85 50 74 34 56 30 38 42 28 64 25 106Z"/></svg><h3>Process and delivery</h3><ul><li>Incident management</li><li>Problem management</li><li>IT project management</li></ul></div>
-      <div><svg viewBox="0 0 120 110" aria-hidden="true"><path fill="#FFFFFF" d="M56 108 40 88 12 78 16 68 38 74 8 46 18 38 44 66 28 20 42 14 54 60 54 6 68 6 67 60 82 14 95 20 78 66 104 38 113 47 84 74 106 68 109 78 80 88 64 108Z"/></svg><h3>Data and AI</h3><ul><li>SQL and Power BI</li><li>Claude Cowork and Code</li><li>Copilot</li></ul></div>
+      <div><svg viewBox="0 0 120 110" aria-hidden="true"><path fill="#6E3F4F" d="M30 6c18 12 26 34 18 56C28 50 20 28 30 6ZM92 30c8 22 2 44-16 58-10-22-4-44 16-58ZM12 72c24-4 44 8 54 32-24 4-46-8-54-32Z"/></svg><h3>Product and clients</h3><ul><li>Product discovery</li><li>Client onboarding</li><li>Stakeholder management</li><li>User research</li><li>User experience design (UED)</li></ul></div>
+      <div><svg viewBox="0 0 120 110" aria-hidden="true"><path fill="#35516D" d="M10 106 13 58 27 26 56 8 86 14 105 38 109 106 86 106 85 50 74 34 56 30 38 42 28 64 25 106Z"/></svg><h3>Process and delivery</h3><ul><li>Incident management</li><li>Problem management</li><li>IT project management</li><li>ITIL</li><li>Creative problem solving</li></ul></div>
+      <div><svg viewBox="0 0 120 110" aria-hidden="true"><g stroke="#6E3F4F" stroke-width="7"><path d="M60 3 60 107M8 55 112 55M22 18 98 92M98 18 22 92M39 7 81 103M81 7 39 103M12 35 108 75M108 35 12 75"/></g></svg><h3>Quality and documentation</h3><ul><li>Product quality</li><li>QA automation</li><li>Software documentation</li></ul></div>
+      <div><svg viewBox="0 0 120 110" aria-hidden="true"><path fill="#FFFFFF" d="M56 108 40 88 12 78 16 68 38 74 8 46 18 38 44 66 28 20 42 14 54 60 54 6 68 6 67 60 82 14 95 20 78 66 104 38 113 47 84 74 106 68 109 78 80 88 64 108Z"/></svg><h3>Data, AI and tools</h3><ul><li>SQL and Power BI</li><li>Claude Cowork and Code</li><li>Copilot</li><li>Atlassian Suite: Jira and Confluence</li><li>Azure DevOps Services</li><li>Userpilot</li></ul></div>
     </div>
   </div>
 </section>
