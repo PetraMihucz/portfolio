@@ -166,6 +166,10 @@ footer :focus-visible,.toolkit :focus-visible{outline-color:var(--white)}
   .tile{padding:16px 12px;border-radius:14px}
   .tile strong{font-size:1.3rem}
 }
+@media(max-width:480px){
+  nav ul{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+  nav a{font-size:1rem}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -177,6 +181,7 @@ footer :focus-visible,.toolkit :focus-visible{outline-color:var(--white)}
       <li><a href="#work">Work</a></li>
       <li><a href="#story">Story</a></li>
       <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
       <li><a href="#certifications">Certifications</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul></nav>
